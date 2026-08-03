@@ -1,0 +1,28 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\HP\\Desktop\\admin (2)\\admin\\admin\\client-fe"
+publishOrigin = "default"
+commandOrigin = "ui"
+base = "C:\\Users\\HP\\Desktop\\admin (2)\\admin\\admin\\client-fe"
+command = "npm run build"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
